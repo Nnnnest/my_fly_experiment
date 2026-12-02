@@ -5,7 +5,7 @@ Code, run records and analysis for a controlled comparison of the `mb` mode of t
 tabular Q-learning, a linear learner and a small MLP on bandit, number-comparison, maze, tic-tac-toe and addition tasks,
 with diagnostics of the Kenyon-cell code, of the plasticity rule and of the ALPN-to-KC wiring.
 
-- Paper: *(add the public preprint link after submission)*
+- Paper: (https://doi.org/10.21203/rs.3.rs-11933368/v1)
 - Code archive (Zenodo, `v2.3-release`): 10.5281/zenodo.23492904
 - Run records and experiment splits (Zenodo): 10.5281/zenodo.23501883
 
