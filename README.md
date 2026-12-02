@@ -14,6 +14,20 @@ This total includes the 1,700 main runs, follow-up experiments and controls, and
 records retained for transparency. It excludes tuning, smoke-test and obsolete tuning runs. The analysis code,
 supplementary tables and figures are maintained in this GitHub repository.
 
+## Research Preprint
+
+**Title:** What a *Drosophila* mushroom-body connectome model can and cannot learn in a simulator: a benchmark against Q-learning and small neural networks
+
+**Author:** Nestor Zudov
+
+### Manuscript
+- [Main manuscript (PDF)](paper/manuscript/Zudov-Connectome-Preprint.pdf)
+- [Supplementary Information (PDF)](paper/manuscript/Zudov-Connectome-Supplementary.pdf)
+
+### Code and data
+- [Archived code release (Zenodo)](https://doi.org/10.5281/zenodo.24340427)
+- [Experimental runs records archive (Zenodo)](https://doi.org/10.5281/zenodo.24340482)
+
 ## Main findings
 
 Numbers, confidence intervals and caveats are in the paper and in `paper/tables/`.
